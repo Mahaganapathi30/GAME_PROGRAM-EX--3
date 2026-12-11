@@ -47,3 +47,9 @@ To Change the third-person character mesh and add animations
 # Output:
 <img width="843" height="577" alt="image" src="https://github.com/user-attachments/assets/173d3bb9-0bef-4c34-abf6-4f08b7e4f8b6" />
 <img width="476" height="420" alt="image" src="https://github.com/user-attachments/assets/702b0547-931d-4bb6-89e6-43d76dd3b527" />
+<img width="1541" height="912" alt="image" src="https://github.com/user-attachments/assets/84583df5-592a-4914-a60e-6bdfb503fc63" />
+
+
+# Result:
+
+Changing the third-person character mesh and adding animations is implemented Successfully.
